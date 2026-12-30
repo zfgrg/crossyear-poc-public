@@ -1,0 +1,12 @@
+{
+  "name": "crossyear-poc",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [2570],
+  "portsAttributes": {
+    "2570": {
+      "label": "crossyear-3d-poc",
+      "onAutoForward": "notify"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/start.sh"
+}
