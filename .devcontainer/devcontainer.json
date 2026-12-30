@@ -8,5 +8,6 @@
       "onAutoForward": "notify"
     }
   },
-  "postStartCommand": "bash .devcontainer/start.sh"
+  "postStartCommand": "bash .devcontainer/start.sh",
+  "postAttachCommand": "gh codespace ports visibility 2570:public -c \"$CODESPACE_NAME\" || true"
 }
