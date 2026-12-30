@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>跨年小屋 · 3D 双人联机 PoC</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div id="app">
+  <canvas id="scene"></canvas>
+  <div id="hud" class="hidden">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span> 跨年小屋 · 3D 联机 PoC</div>
+      <div class="chips">
+        <span class="chip" id="chipRoom">房间：—</span>
+        <span class="chip" id="chipMe">我：—</span>
+        <span class="chip" id="chipOther">她：等待进入</span>
+        <span class="chip" id="chipCat">猫：—</span>
+      </div>
+    </div>
+    <div class="asset-badge">当前为功能验证占位模型 · 最终美术待你确认</div>
+    <div class="toast" id="toast"></div>
+    <div class="bottombar">
+      <div class="hint">WASD 移动 · E 互动 · 1 招手 · 2 比心 · 靠近桌上的回忆盒子，两人各按一次 E</div>
+      <div class="actions">
+        <button id="btnInvite">复制邀请链接</button>
+        <button id="btnWave">1 招手</button>
+        <button id="btnHeart">2 比心</button>
+        <span class="fps" id="fps">FPS --</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="landing">
+    <div class="card">
+      <div class="eyebrow">CROSSYEAR 2027 · 3D CO-OP POC</div>
+      <h1>跨年小屋</h1>
+      <p class="sub">两台电脑，各控制一个角色，陪猫、开回忆盒子、一起走到海边。<br>此页只验证联机、同步、断线恢复与猫的行为，不是最终画面。</p>
+      <label>你的名字
+        <input id="nameInput" maxlength="12" value="旅人" autocomplete="off" />
+      </label>
+      <button class="primary" id="btnCreate">创建房间</button>
+      <div class="or"><span>或加入已有房间</span></div>
+      <label>房间码
+        <input id="roomInput" maxlength="24" placeholder="粘贴对方发来的房间码" autocomplete="off" />
+      </label>
+      <button id="btnJoin">加入房间</button>
+      <div class="err" id="landingErr"></div>
+    </div>
+  </div>
+
+  <div id="loading" class="hidden"><div class="spinner"></div><span>正在进入小屋…</span></div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

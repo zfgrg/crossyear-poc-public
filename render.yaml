@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: crossyear-2027-poc
+    runtime: node
+    plan: free
+    rootDir: colyseus-poc
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production

@@ -1,0 +1,13 @@
+node_modules/
+**/node_modules/
+**/data/rooms/
+**/*.log
+**/shots/
+tools/
+app/
+cross-machine/
+assets/
+microverse-main.zip
+.env
+.env.*
+!.env.example
